@@ -1,0 +1,70 @@
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Моё Био</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <video class="bg" autoplay muted loop playsinline>
+        <source src="./src/video_2025-07-31_12-33-57.mp4" type="video/mp4">
+    </video>
+    <div class="waterfall-left"></div>
+    <div class="waterfall-bottom"></div>
+    <div class="container">
+        <div class="profile">
+            <div class="avatar-glow">
+                <img class="avatar" src="./src/photo_2025-07-02_23-28-23.jpg" alt="avatar">
+            </div>
+            <div class="info">
+                <h1 class="typing">Unekovsky</h1>
+                <p>
+                    𝕸𝖞 𝖓𝖆𝖒𝖊: ? <br>
+                    𝕸𝖞 𝖓𝖎𝖈𝖐𝖓𝖆𝖒𝖊: Unek <br>
+                    𝕸𝖞 𝖚𝖘𝖊𝖗𝖓𝖆𝖒𝖊: Unekovsky <br>
+                    𝕸𝖞 𝖈𝖔𝖚𝖓𝖙𝖗𝖞: Russia <br>
+                    𝕸𝖞 𝖙𝖔𝖜𝖓: ?<br>
+                    <small>.exe</small>
+                </p>
+                <div class="social">
+                    <a href="https://t.me/Unekovsky" target="_blank">
+                        <i class="fab fa-telegram"></i> Telegram
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const words = "I'm Unekovsky";
+        const waterfallLeft = document.querySelector('.waterfall-left');
+        const waterfallBottom = document.querySelector('.waterfall-bottom');
+
+        for (let i = 0; i < 15; i++) {
+            const span = document.createElement('span');
+            span.textContent = words;
+            span.style.top = `-${Math.random() * 100}px`;
+            span.style.left = `${Math.random() * 120}px`;
+            span.style.animationDuration = `${8 + Math.random() * 7}s`;
+            span.style.animationDelay = `${Math.random() * 10}s`;
+            span.style.color = 'whitesmoke';
+            waterfallLeft.appendChild(span);
+        }
+
+        for (let i = 0; i < 15; i++) {
+            const span = document.createElement('span');
+            span.textContent = words;
+            span.style.left = `-${Math.random() * 150}px`;
+            span.style.bottom = `0px`;
+            span.style.animationDuration = `${10 + Math.random() * 8}s`;
+            span.style.animationDelay = `${Math.random() * 10}s`;
+            span.style.color = 'whitesmoke';
+            waterfallBottom.appendChild(span);
+        }
+    </script>
+</body>
+
+</html>
